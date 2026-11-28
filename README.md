@@ -1,3 +1,4 @@
+**CFT-Chat-Backend**
 Module	Method	Endpoint
 Auth	POST	/api/auth/register
 Auth	POST	/api/auth/login
